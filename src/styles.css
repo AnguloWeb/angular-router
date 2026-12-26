@@ -1,0 +1,473 @@
+html,
+body {
+  margin: 0;
+  background: #0d0f13;
+  color: #ece7db;
+  font:
+    16px/1.45 system-ui,
+    sans-serif;
+}
+app-root {
+  display: block;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+a {
+  color: inherit;
+}
+body > app-root > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+  border-bottom: 1px solid #22262e;
+}
+.marca {
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+}
+nav {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  font-size: 14px;
+}
+.carrito {
+  background: #15181e;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-variant-numeric: tabular-nums;
+}
+button {
+  background: #22262e;
+  color: #ece7db;
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+button.agregar {
+  background: #e23c52;
+  color: #fff;
+  padding: 12px 22px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+.detalle {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 32px;
+  padding: 28px 0;
+}
+.detalle img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+.detalle h1 {
+  margin: 0 0 6px;
+  font-size: 30px;
+}
+.precio {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+.tallas {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0;
+  flex-wrap: wrap;
+}
+.tallas button.activa {
+  outline: 2px solid #ece7db;
+}
+.cargando {
+  padding: 80px 0;
+  color: #9a968c;
+}
+h2 {
+  margin: 28px 0 12px;
+  font-size: 20px;
+}
+.resenas article {
+  background: #15181e;
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+}
+.resenas header {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+}
+.estrellas {
+  color: #e7ae83;
+  letter-spacing: 1px;
+}
+.resenas time {
+  color: #9a968c;
+  font-size: 13px;
+  margin-left: auto;
+}
+.resenas p {
+  margin: 6px 0;
+}
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 14px;
+}
+.tarjetas article {
+  display: grid;
+  gap: 6px;
+  background: #15181e;
+  border-radius: 10px;
+  padding: 12px;
+}
+.tarjetas a {
+  display: grid;
+  gap: 6px;
+  text-decoration: none;
+}
+.tarjetas img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.espacio-resenas {
+  min-height: 900px;
+}
+.espacio-recomendados {
+  min-height: 300px;
+}
+footer {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid #22262e;
+  color: #9a968c;
+  font-size: 14px;
+}
+@media (max-width: 700px) {
+  .detalle {
+    grid-template-columns: 1fr;
+  }
+}
+.caracteristicas {
+  margin: 0;
+  padding-left: 20px;
+  color: #b9b5ab;
+  display: grid;
+  gap: 6px;
+}
+app-icono {
+  display: inline-flex;
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+app-icono svg {
+  width: 100%;
+  height: 100%;
+}
+.carrito {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+button.agregar {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.pasos {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  list-style: none;
+  margin: 28px 0 0;
+  padding: 0;
+}
+.pasos li {
+  display: inline-flex;
+  padding: 8px;
+  border-radius: 999px;
+  background: #15181e;
+  color: #7d7b76;
+}
+.pasos .sep {
+  width: 32px;
+  height: 2px;
+  padding: 0;
+  background: #22262e;
+}
+.pasos li.activo {
+  background: #ece7db;
+  color: #0d0f13;
+}
+.lineas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+  max-width: 640px;
+}
+app-linea-pedido {
+  display: grid;
+  grid-template-columns: 64px 1fr auto auto;
+  align-items: center;
+  gap: 16px;
+  background: #15181e;
+  border-radius: 12px;
+  padding: 12px 16px;
+}
+app-linea-pedido img {
+  border-radius: 8px;
+  background: #22262e;
+}
+.cantidad {
+  color: #9a968c;
+  font-variant-numeric: tabular-nums;
+}
+.monto {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.fila-envio {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 640px;
+  margin: 16px 0;
+  padding: 12px 16px;
+  border-top: 1px solid #22262e;
+  border-bottom: 1px solid #22262e;
+  color: #b9b5ab;
+}
+.fila-envio .monto {
+  margin-left: auto;
+  color: #ece7db;
+}
+button.icono {
+  display: inline-flex;
+  padding: 8px;
+  border-radius: 999px;
+}
+.acciones {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 8px;
+}
+button.primario,
+a.boton.primario {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #e23c52;
+  color: #fff;
+  padding: 12px 22px;
+  font-weight: 600;
+}
+.archivo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #b9b5ab;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Router: navegación, barra de carga, panel lateral, cuenta, ingresar, ayuda */
+nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+nav a.activo {
+  background: #22262e;
+}
+.barra-carga {
+  position: fixed;
+  inset: 0 0 auto;
+  height: 3px;
+  background: #e23c52;
+  transform-origin: left;
+  animation: cargando 1.2s ease-out forwards;
+  z-index: 10;
+}
+@keyframes cargando {
+  from {
+    transform: scaleX(0.05);
+  }
+  to {
+    transform: scaleX(0.9);
+  }
+}
+.recomendados {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.panel-lateral {
+  position: fixed;
+  inset: 0 0 0 auto;
+  width: min(380px, 100vw);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  box-sizing: border-box;
+  background: #15181e;
+  border-left: 1px solid #22262e;
+  box-shadow: -24px 0 48px rgb(0 0 0 / 45%);
+  z-index: 5;
+  view-transition-name: panel-lateral;
+}
+.panel-lateral header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+}
+.panel-lateral .cerrar {
+  margin-left: auto;
+  display: inline-flex;
+  padding: 6px;
+  border-radius: 999px;
+  background: #22262e;
+}
+.panel-lateral .lineas {
+  flex: 1;
+  overflow: auto;
+  margin: 0;
+}
+.panel-lateral app-linea-pedido {
+  grid-template-columns: 48px 1fr auto;
+}
+.panel-lateral app-linea-pedido img {
+  width: 48px;
+  height: 48px;
+}
+.panel-lateral app-linea-pedido .cantidad {
+  display: none;
+}
+.envio-gratis {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 6px 10px;
+  color: #b9b5ab;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.envio-gratis span {
+  grid-column: 2;
+}
+.envio-gratis progress {
+  width: 100%;
+  height: 6px;
+  appearance: none;
+  border: 0;
+  border-radius: 999px;
+  background: #22262e;
+  overflow: hidden;
+}
+.envio-gratis progress::-webkit-progress-bar {
+  background: #22262e;
+}
+.envio-gratis progress::-webkit-progress-value {
+  background: #9ccfa4;
+}
+a.boton {
+  justify-content: center;
+  text-decoration: none;
+  border-radius: 8px;
+}
+.cuenta {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 24px;
+}
+.grafico {
+  margin: 0;
+  height: 280px;
+  background: #15181e;
+  border-radius: 12px;
+  padding: 16px;
+}
+.pedidos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.pedidos li {
+  display: flex;
+  justify-content: space-between;
+  background: #15181e;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-variant-numeric: tabular-nums;
+}
+.pedidos time {
+  color: #9a968c;
+}
+.ingresar {
+  display: grid;
+  gap: 14px;
+  max-width: 360px;
+  margin: 48px auto;
+  padding: 28px;
+  background: #15181e;
+  border-radius: 14px;
+}
+.ingresar .grande {
+  justify-self: center;
+  width: 48px;
+  height: 48px;
+}
+.ingresar label {
+  display: grid;
+  gap: 6px;
+  color: #b9b5ab;
+}
+.ingresar input {
+  font: inherit;
+  color: #ece7db;
+  background: #0d0f13;
+  border: 1px solid #22262e;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.ingresar button {
+  justify-content: center;
+}
+.preguntas {
+  display: grid;
+  gap: 10px;
+}
+.preguntas details {
+  background: #15181e;
+  border-radius: 10px;
+  padding: 14px 18px;
+}
+.preguntas summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+@media (max-width: 640px) {
+  .cuenta {
+    grid-template-columns: 1fr;
+  }
+}
